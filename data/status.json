@@ -14,7 +14,7 @@
         "description": "request to https://health.aws.amazon.com/health/status/current-events.json failed, reason: connect ETIMEDOUT 44.216.189.46:443"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z",
+    "lastChecked": "2026-12-30T20:34:55.202Z",
     "url": "https://health.aws.amazon.com/health/status"
   },
   "Azure": {
@@ -52,7 +52,7 @@
         "description": "request to https://azure.microsoft.com/en-us/status/feed/ failed, reason: getaddrinfo EAI_AGAIN azure.microsoft.com"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z",
+    "lastChecked": "2026-12-30T20:34:55.202Z",
     "url": "https://azure.status.microsoft/en-us/status"
   },
   "GCP": {
@@ -130,14 +130,14 @@
         "description": "Network traffic to Google Cloud originating from Delhi, Chennai, Mumbai and surrounding areas is experiencing intermittent periods of elevated latency and possible packet loss."
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z",
+    "lastChecked": "2026-12-30T20:34:55.202Z",
     "url": "https://status.cloud.google.com/"
   },
   "OCI": {
     "status": "UP",
     "description": "OCI services are responding.",
     "history": [],
-    "lastChecked": "2026-12-30T13:48:20.184Z",
+    "lastChecked": "2026-12-30T20:34:55.202Z",
     "url": "https://ocistatus.oraclecloud.com/"
   },
   "Supabase": {
@@ -525,7 +525,7 @@
         "description": "Minor Service Outage"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z",
+    "lastChecked": "2026-12-30T20:34:55.202Z",
     "url": "https://status.supabase.com/"
   },
   "GitHub": {
@@ -998,7 +998,7 @@
         "description": "Partial System Outage"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z",
+    "lastChecked": "2026-12-30T20:34:55.202Z",
     "url": "https://www.githubstatus.com/"
   },
   "Netlify": {
@@ -1401,7 +1401,7 @@
         "description": "Partial System Outage"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z",
+    "lastChecked": "2026-12-30T20:34:55.202Z",
     "url": "https://www.netlifystatus.com/"
   },
   "Atlassian": {
@@ -1439,7 +1439,7 @@
         "description": "HTTP 503"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z",
+    "lastChecked": "2026-12-30T20:34:55.202Z",
     "url": "https://status.atlassian.com/"
   },
   "npm": {
@@ -1607,7 +1607,7 @@
         "description": "Partially Degraded Service"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z",
+    "lastChecked": "2026-12-30T20:34:55.202Z",
     "url": "https://status.npmjs.org/"
   },
   "Cloudflare": {
@@ -1636,7 +1636,7 @@
         "description": "HTTP 405"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z"
+    "lastChecked": "2026-12-30T20:34:55.202Z"
   },
   "Vercel": {
     "status": "UP",
@@ -1954,11 +1954,11 @@
         "description": "All Systems Operational"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z"
+    "lastChecked": "2026-12-30T20:34:55.202Z"
   },
   "Twilio": {
     "status": "DEGRADED",
-    "description": "Partially Degraded Service",
+    "description": "Service Under Maintenance",
     "url": "https://status.twilio.com/",
     "history": [
       {
@@ -2162,7 +2162,7 @@
         "description": "All Systems Operational"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z"
+    "lastChecked": "2026-12-30T20:34:55.202Z"
   },
   "DigitalOcean": {
     "status": "UP",
@@ -2670,7 +2670,7 @@
         "description": "Service Under Maintenance"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z"
+    "lastChecked": "2026-12-30T20:34:55.202Z"
   },
   "PyPI": {
     "status": "UP",
@@ -2758,7 +2758,7 @@
         "description": "HTTP 503"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z"
+    "lastChecked": "2026-12-30T20:34:55.202Z"
   },
   "DockerHub": {
     "status": "UP",
@@ -2826,7 +2826,7 @@
         "description": "Full Service Disruption"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z"
+    "lastChecked": "2026-12-30T20:34:55.202Z"
   },
   "Firebase": {
     "status": "UP",
@@ -2939,11 +2939,11 @@
         "description": "All Firebase services are operating normally."
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z"
+    "lastChecked": "2026-12-30T20:34:55.202Z"
   },
   "SendGrid": {
     "status": "DEGRADED",
-    "description": "Partially Degraded Service",
+    "description": "Service Under Maintenance",
     "url": "https://status.sendgrid.com/",
     "history": [
       {
@@ -3142,7 +3142,7 @@
         "description": "All Systems Operational"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z"
+    "lastChecked": "2026-12-30T20:34:55.202Z"
   },
   "MongoDB Atlas": {
     "status": "UP",
@@ -3450,7 +3450,7 @@
         "description": "Minor Service Outage"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z"
+    "lastChecked": "2026-12-30T20:34:55.202Z"
   },
   "Claude": {
     "status": "UP",
@@ -3958,6 +3958,6 @@
         "description": "Minor Service Outage"
       }
     ],
-    "lastChecked": "2026-12-30T13:48:20.184Z"
+    "lastChecked": "2026-12-30T20:34:55.202Z"
   }
 }
